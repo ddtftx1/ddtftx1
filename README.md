@@ -4,6 +4,8 @@
 
 <p align="center">我关心的是「这东西到底怎么跑起来的」，不是「它看起来好不好」。</p>
 
+<p align="center"><a href="./README.md"><b>简体中文</b></a> · <a href="./README.en.md">English</a></p>
+
 ---
 
 ## 仓库
