@@ -1,6 +1,6 @@
-<h1 align="center">ddtftx1</h1>
+<h1 align="center">AdroitHare8579</h1>
 
-<p align="center"><b>AdroitHare8579</b></p>
+<p align="center">GitHub: ddtftx1</p>
 
 <p align="center">I care about <i>how</i> a thing actually runs, not about how it looks.</p>
 

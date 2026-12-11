@@ -1,6 +1,6 @@
-<h1 align="center">ddtftx1</h1>
+<h1 align="center">AdroitHare8579</h1>
 
-<p align="center"><b>AdroitHare8579</b></p>
+<p align="center">GitHub: ddtftx1</p>
 
 <p align="center">我关心的是「这东西到底怎么跑起来的」，不是「它看起来好不好」。</p>
 
